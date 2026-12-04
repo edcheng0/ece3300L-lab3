@@ -38,9 +38,6 @@ Simulation screenshot:
 Block diagram:
 ![Block diagram](screenshots/part1_blockdiagram.png)
 
-Demo video:
-[![Demo Video](screenshots/part1_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
-
 ## Part 2 – Seven-Segment Driver
 Built `first_sseg_driver`, which uses `decoder_generic` to select the active digit's anode and `hex2sseg` to drive the segments. `first_sseg_driver_test` wraps it as the top module. Verified with `tb_first_sseg_driver` and `tb_first_sseg_driver_test`, then tested on the board.
 
@@ -49,9 +46,6 @@ Simulation screenshot:
 
 Block diagram:
 ![Block diagram](screenshots/part2_blockdiagram.png)
-
-Demo video:
-[![Demo Video](screenshots/part2_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
 
 ## Part 3 – Calculator with Seven-Segment Output
 Connected the Lab 2 simple calculator to the Part 2 seven-segment driver in `simple_calc_first_sseg`, so the calculator result appears on the display. Verified with exhaustive and simplified testbenches, then tested on the board.
