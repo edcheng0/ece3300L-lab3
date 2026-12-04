@@ -57,5 +57,4 @@ Block diagram:
 ![Block diagram](screenshots/part3_blockdiagram.png)
 
 Demo video:
-[![Demo Video](screenshots/part3_demo_thumbnail.png)](https://github.com/user-attachments/assets/a78fd9fa-05e6-41d9-a56a-f6753bcfcade
-)
+[![Demo Video](screenshots/part3_demo_thumbnail.png)](https://github.com/user-attachments/assets/d7e6d48f-50dc-4ae9-8be6-50331911d0c0)
